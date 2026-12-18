@@ -26,7 +26,7 @@
   },
   "devDependencies": {
     "@peiyanlu/release": "^1.3.1",
-    "@peiyanlu/test-tools": "^0.0.7",
+    "@peiyanlu/test-tools": "^1.1.0",
     "@types/node": "^24.13.3",
     "@vitest/coverage-v8": "^4.1.12",
     "publint": "^0.3.25",
