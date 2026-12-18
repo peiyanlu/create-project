@@ -230,8 +230,8 @@ importers:
         specifier: ^1.3.1
         version: 1.3.1(conventional-commits-filter@6.0.1)
       '@peiyanlu/test-tools':
-        specifier: ^0.0.7
-        version: 0.0.7
+        specifier: ^1.1.0
+        version: 1.1.0
       '@types/node':
         specifier: ^24.13.3
         version: 24.13.3
@@ -420,8 +420,8 @@ packages:
     engines: {node: '>=20'}
     hasBin: true
 
-  '@peiyanlu/test-tools@0.0.7':
-    resolution: {integrity: sha512-hTDBWgh2In2+JyOoBYmIfbBMrosauzQyCmMZ0DdCOlr77kJBQkL7McRFwSC2bI6hUoogwNHElIfC3sakolXdSA==}
+  '@peiyanlu/test-tools@1.1.0':
+    resolution: {integrity: sha512-Z0RM8WQk5tG4upOzNrOJY+FNtyloMGvPCKis+ptMT5Pj6l2LqI/aHFT5JiwY8dX+GQrT0/ZfvwdeJI7ptQ/Cqg==}
     engines: {node: '>=22'}
 
   '@peiyanlu/ts-utils@0.0.12':
@@ -1596,9 +1596,9 @@ snapshots:
     transitivePeerDependencies:
       - conventional-commits-filter
 
-  '@peiyanlu/test-tools@0.0.7':
+  '@peiyanlu/test-tools@1.1.0':
     dependencies:
-      '@peiyanlu/ts-utils': 0.0.12
+      '@peiyanlu/ts-utils': 1.2.0
 
   '@peiyanlu/ts-utils@0.0.12': {}
 
